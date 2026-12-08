@@ -1,0 +1,14 @@
+venv/
+.venv/
+.venv312/
+__pycache__/
+*.py[cod]
+.streamlit/
+
+# UNSW-NB15 source data: downloaded separately
+*.csv
+data/*.csv
+
+# Logs and local artifacts
+*.log
+*.zip
