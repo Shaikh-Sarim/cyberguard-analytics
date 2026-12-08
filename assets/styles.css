@@ -23,3 +23,9 @@ hr { border-color:#17304a; }
 .section-spacer { height:18px; }
 [data-testid="stSidebarNav"] { display: none; }
 [data-testid="stCaptionContainer"] { text-align: center; color: #86a3bc; padding: 8px 0 20px; }
+.stApp p, .stApp label, .stApp span, .stApp div { color: #dce8f5; }
+h1, h2, h3, h4, h5, h6 { color: #edf7ff !important; }
+.stApp input, .stApp select, [data-baseweb="select"] span, [data-baseweb="select"] div { color: #edf7ff !important; }
+[data-baseweb="select"] > div { background: #0d2238 !important; border-color: #214763 !important; }
+[data-testid="stMetricLabel"], [data-testid="stMetricValue"] { color: #edf7ff !important; }
+[data-testid="stNotification"], [data-testid="stAlert"] { color: #dce8f5 !important; }

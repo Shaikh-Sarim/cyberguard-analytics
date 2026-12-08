@@ -3,7 +3,6 @@ venv/
 .venv312/
 __pycache__/
 *.py[cod]
-.streamlit/
 
 # Keep deployment dataset explicitly included below
 
